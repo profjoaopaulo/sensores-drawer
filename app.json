@@ -20,10 +20,25 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACTIVITY_RECOGNITION"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-router"
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow $(sensores-drawer) to access your device motion"
+        }
+      ]
+    ],
+    "scheme": "your-app-scheme"
   }
 }
